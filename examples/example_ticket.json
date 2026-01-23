@@ -1,0 +1,32 @@
+{
+  "key": "NETOPS-123",
+  "fields": {
+    "summary": "Unable to connect to application server from web tier",
+    "description": "Users are reporting intermittent connectivity issues when accessing the application at app.example.com. The web servers in subnet 10.0.1.0/24 cannot reach the application servers in subnet 10.0.2.0/24 on port 8080. The issue started approximately 2 hours ago.\n\nAffected Resources:\n- Source: Web Server (10.0.1.10, i-0123456789abcdef0)\n- Destination: App Server (10.0.2.20, i-abcdef0123456789)\n- Port: 8080\n- Protocol: TCP\n\nError Message: Connection timeout after 60 seconds",
+    "status": {
+      "name": "Open"
+    },
+    "priority": {
+      "name": "High"
+    },
+    "reporter": {
+      "displayName": "John Smith"
+    },
+    "assignee": null,
+    "created": "2024-01-15T10:30:00.000+0000",
+    "updated": "2024-01-15T10:30:00.000+0000",
+    "labels": [
+      "connectivity",
+      "service-webapp",
+      "aws"
+    ],
+    "components": [
+      {
+        "name": "Network"
+      },
+      {
+        "name": "AWS"
+      }
+    ]
+  }
+}
